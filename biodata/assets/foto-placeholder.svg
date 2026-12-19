@@ -1,0 +1,11 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="600" fill="#f4efff"/>
+  <circle cx="300" cy="250" r="90" fill="#e7daff"/>
+  <circle cx="300" cy="250" r="70" fill="#fff"/>
+  <path d="M160 430 Q300 360 440 430 L540 540 L60 540 Z" fill="#cdbffc"/>
+  <g stroke="#b18aff" stroke-width="4" stroke-linecap="round">
+    <line x1="240" y1="220" x2="360" y2="220"/>
+    <line x1="300" y1="180" x2="300" y2="320"/>
+  </g>
+  <text x="300" y="540" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#7c3aed" font-weight="600">Foto Profil</text>
+</svg>

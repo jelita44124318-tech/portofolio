@@ -1,0 +1,10 @@
+{
+  "nama": "Nama Anda",
+  "tanggalLahir": "Tanggal Lahir",
+  "tempatLahir": "Tempat Lahir",
+  "jenisKelamin": "Jenis Kelamin",
+  "alamat": "Alamat",
+  "noTelepon": "No. Telepon",
+  "email": "email@contoh.com",
+  "foto": "foto-placeholder.svg"
+}
